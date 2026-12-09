@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>QuikOrganaze — Органайзер справ</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="app-header">
+        <div>
+          <p class="eyebrow">QuikOrganaze</p>
+          <h1>Органайзер справ</h1>
+        </div>
+        <span id="taskCount" class="task-count" aria-live="polite"></span>
+      </header>
+
+      <div id="storageWarning" class="storage-warning" role="alert" hidden></div>
+
+      <section class="task-entry" aria-labelledby="addTaskHeading">
+        <h2 id="addTaskHeading">Додати задачу</h2>
+        <form id="taskForm" novalidate>
+          <div class="form-grid">
+            <div class="field field-title">
+              <label for="taskTitle">Назва задачі</label>
+              <input id="taskTitle" name="title" type="text" minlength="2" maxlength="120" autocomplete="off" required>
+              <span id="titleError" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <div class="field">
+              <label for="taskDeadline">Дедлайн</label>
+              <input id="taskDeadline" name="deadline" type="date" required>
+              <span id="deadlineError" class="field-error" aria-live="polite"></span>
+            </div>
+
+            <label class="priority-control" for="taskPriority">
+              <input id="taskPriority" name="priority" type="checkbox">
+              <span>Пріоритетна задача</span>
+            </label>
+          </div>
+
+          <button class="button button-primary" type="submit">Додати задачу</button>
+        </form>
+      </section>
+
+      <section class="filters" aria-labelledby="filtersHeading">
+        <h2 id="filtersHeading">Фільтр за дедлайном</h2>
+        <form id="filterForm" class="filter-grid">
+          <div class="field">
+            <label for="filterStart">Від</label>
+            <input id="filterStart" name="filterStart" type="date">
+          </div>
+          <div class="field">
+            <label for="filterEnd">До</label>
+            <input id="filterEnd" name="filterEnd" type="date">
+          </div>
+          <button id="clearFilters" class="button button-secondary" type="button">Скинути</button>
+        </form>
+        <p id="filterError" class="field-error" aria-live="polite"></p>
+      </section>
+
+      <div class="views">
+        <section class="task-section" aria-labelledby="allTasksHeading">
+          <div class="section-heading">
+            <h2 id="allTasksHeading">Усі задачі</h2>
+            <span id="allTaskCount" class="section-count"></span>
+          </div>
+          <ul id="taskList" class="task-list"></ul>
+        </section>
+
+        <aside class="priority-panel" aria-labelledby="priorityHeading">
+          <div class="section-heading">
+            <h2 id="priorityHeading">Пріоритетні</h2>
+            <span id="priorityCount" class="section-count"></span>
+          </div>
+          <ul id="priorityList" class="task-list"></ul>
+        </aside>
+
+        <aside class="overdue-panel" aria-labelledby="overdueHeading">
+          <div class="section-heading">
+            <h2 id="overdueHeading">Прострочені</h2>
+            <span id="overdueCount" class="section-count"></span>
+          </div>
+          <ul id="overdueList" class="task-list"></ul>
+        </aside>
+      </div>
+    </main>
+
+    <template id="taskTemplate">
+      <li class="task-card">
+        <div class="task-card-main">
+          <button class="priority-button" type="button" aria-pressed="false">
+            <span class="priority-icon" aria-hidden="true"></span>
+            <span class="priority-label"></span>
+          </button>
+          <div class="task-info">
+            <h3 class="task-title"></h3>
+            <p class="task-meta">
+              <span class="deadline-label"></span>
+              <span class="urgency-label"></span>
+            </p>
+          </div>
+          <button class="delete-button" type="button" aria-label="Видалити задачу">Видалити</button>
+        </div>
+      </li>
+    </template>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
