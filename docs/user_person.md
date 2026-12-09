@@ -1,85 +1,91 @@
-## Цільова аудиторія
-Люди віком від 14 до 20 років, яким потрібнен органайзер справ
- 
-## Персона 1 : Степан
- 
-### Особиста інформація
-- ім'я : Степан
-- Вік : 15
-- Рід занять: Учень школи також бере участь у багатьох активностяг
-### Цілі
-- Збільшити кількість вільного часу шляхом правильного організування справ
-- Покращити навички управління часом
- 
-### Потреби та труднощі
-- Забуває про терміни виконання завдань
-- Не завжди правильно визначає пріоритети
- 
-### Поточне рішення
-Йому нагадують його друзі
- 
-### Очікуванний результат
-Отримує зрозумілий щоденний органайзер справ
- 
-### Поведінка користувача
-- Щодня користується телефоном
-- надає перевагу простим та доступним інтерфейсам
-- переглядає завдання після занять
- 
-### Технічні навички
-Середні рівень
+## Target Audience
 
-## Персона 2 : Стас
- 
-### Особиста інформація
-- ім'я : Стас
-- Вік : 19
-- Рід занять: Студент університету у якого дуже багато додаткових задач
-### Цілі
-- Збільшити кількість вільного часу шляхом правильного організування справ
-- Навчитися розставляти пріорітети різним задачам а також організовувати свій час
-### Потреби та труднощі
-- Забуває про терміни виконання завдань
-- Не завжди правильно визначає пріоритети
-- Потребує Push-повідомлення які можна побачити на початковому екрані
-### Поточне рішення
-Користується нотатками в телефоні що не є дуже комфортним
- 
-### Очікуванний результат
-Отримує зрозумілий щоденний органайзер справ
- 
-### Поведінка користувача
-- Щодня користується телефоном
-- надає перевагу простим та доступним інтерфейсам
-- переглядає завдання після занять
- 
-### Технічні навички
-Високий рівень
+People aged 14 to 20 who need a task organizer.
 
-## Персона 1 : Артем
- 
-### Особиста інформація
-- ім'я : Степан
-- Вік : 18
-- Рід занять: Учень IT академії 
-### Цілі
-- Збільшити кількість вільного часу шляхом правильного організування справ
-- Покращити навички управління часом
- 
-### Потреби та труднощі
-- Забуває про терміни виконання завдань
-- Не завжди правильно визначає пріоритети
- 
-### Поточне рішення
-Йому нагадують його друзі і батьки а також користується нотатками
- 
-### Очікуванний результат
-Отримує зрозумілий щоденний органайзер справ
- 
-### Поведінка користувача
-- Щодня користується телефоном
-- надає перевагу простим та доступним інтерфейсам
-- переглядає завдання після занять а також під час занять
- 
-### Технічні навички
-Середні рівень
+## Persona 1: Stepan
+
+### Personal Information
+- Name: Stepan
+- Age: 15
+- Occupation: School student who also participates in many activities
+
+### Goals
+- Increase free time by organizing tasks effectively.
+- Improve time-management skills.
+
+### Needs and Challenges
+- Forgets task deadlines.
+- Does not always prioritize tasks correctly.
+
+### Current Solution
+His friends remind him.
+
+### Expected Outcome
+He gets a clear, everyday task organizer.
+
+### User Behavior
+- Uses a phone every day.
+- Prefers simple, accessible interfaces.
+- Reviews tasks after classes.
+
+### Technical Skills
+Intermediate
+
+## Persona 2: Stas
+
+### Personal Information
+- Name: Stas
+- Age: 19
+- Occupation: University student with many additional tasks
+
+### Goals
+- Increase free time by organizing tasks effectively.
+- Learn to prioritize different tasks and manage time.
+
+### Needs and Challenges
+- Forgets task deadlines.
+- Does not always prioritize tasks correctly.
+- Needs push notifications that can be seen on the home screen.
+
+### Current Solution
+He uses notes on his phone, which is not very convenient.
+
+### Expected Outcome
+He gets a clear, everyday task organizer.
+
+### User Behavior
+- Uses a phone every day.
+- Prefers simple, accessible interfaces.
+- Reviews tasks after classes.
+
+### Technical Skills
+Advanced
+
+## Persona 1: Artem
+
+### Personal Information
+- Name: Stepan
+- Age: 18
+- Occupation: Student at an IT academy
+
+### Goals
+- Increase free time by organizing tasks effectively.
+- Improve time-management skills.
+
+### Needs and Challenges
+- Forgets task deadlines.
+- Does not always prioritize tasks correctly.
+
+### Current Solution
+His friends and parents remind him, and he also uses notes.
+
+### Expected Outcome
+He gets a clear, everyday task organizer.
+
+### User Behavior
+- Uses a phone every day.
+- Prefers simple, accessible interfaces.
+- Reviews tasks after classes and during classes.
+
+### Technical Skills
+Intermediate

@@ -208,6 +208,9 @@ function createTaskCard(task) {
   const urgencyLabel = fragment.querySelector(".urgency-label");
   const priorityButton = fragment.querySelector(".priority-button");
   const priorityLabel = fragment.querySelector(".priority-label");
+  const editButton = fragment.querySelector(".edit-button");
+  const editTitle = fragment.querySelector(".edit-title");
+  const editDeadline = fragment.querySelector(".edit-deadline");
   const deleteButton = fragment.querySelector(".delete-button");
   const urgency = getUrgency(task.deadline);
 
@@ -229,6 +232,11 @@ function createTaskCard(task) {
       ? `Прибрати «${task.title}» із пріоритетних`
       : `Додати «${task.title}» у пріоритетні`
   );
+
+  editButton.dataset.action = "edit";
+  editButton.setAttribute("aria-label", `Редагувати задачу «${task.title}»`);
+  editTitle.value = task.title;
+  editDeadline.value = task.deadline;
 
   deleteButton.dataset.action = "delete";
   deleteButton.setAttribute("aria-label", `Видалити задачу «${task.title}»`);
@@ -337,6 +345,24 @@ function handleTaskAction(event) {
     return;
   }
 
+  if (actionButton.dataset.action === "edit") {
+    const view = card.querySelector(".task-card-view");
+    const editForm = card.querySelector(".task-edit-form");
+    view.hidden = true;
+    editForm.hidden = false;
+    editForm.querySelector(".edit-title").focus();
+    return;
+  }
+
+  if (actionButton.dataset.action === "cancel-edit") {
+    const view = card.querySelector(".task-card-view");
+    const editForm = card.querySelector(".task-edit-form");
+    editForm.querySelector(".edit-error").textContent = "";
+    editForm.hidden = true;
+    view.hidden = false;
+    return;
+  }
+
   if (actionButton.dataset.action === "toggle-priority") {
     task.priority = !task.priority;
   } else if (actionButton.dataset.action === "delete") {
@@ -347,9 +373,48 @@ function handleTaskAction(event) {
   renderTasks();
 }
 
+function handleTaskEdit(event) {
+  const editForm = event.target.closest(".task-edit-form");
+  if (!editForm) {
+    return;
+  }
+
+  event.preventDefault();
+  const card = editForm.closest("[data-task-id]");
+  const task = tasks.find((item) => item.id === card.dataset.taskId);
+  if (!task) {
+    return;
+  }
+
+  const title = editForm.querySelector(".edit-title").value.trim();
+  const deadline = editForm.querySelector(".edit-deadline").value;
+  const error = editForm.querySelector(".edit-error");
+  error.textContent = "";
+
+  if (title.length < MIN_TITLE_LENGTH || title.length > MAX_TITLE_LENGTH) {
+    error.textContent = `Назва має містити від ${MIN_TITLE_LENGTH} до ${MAX_TITLE_LENGTH} символів.`;
+    editForm.querySelector(".edit-title").focus();
+    return;
+  }
+
+  if (!deadline) {
+    error.textContent = "Оберіть дедлайн.";
+    editForm.querySelector(".edit-deadline").focus();
+    return;
+  }
+
+  task.title = title;
+  task.deadline = deadline;
+  saveTasks();
+  renderTasks();
+}
+
 elements.taskList.addEventListener("click", handleTaskAction);
 elements.priorityList.addEventListener("click", handleTaskAction);
 elements.overdueList.addEventListener("click", handleTaskAction);
+elements.taskList.addEventListener("submit", handleTaskEdit);
+elements.priorityList.addEventListener("submit", handleTaskEdit);
+elements.overdueList.addEventListener("submit", handleTaskEdit);
 
 tasks = loadTasks();
 renderTasks();

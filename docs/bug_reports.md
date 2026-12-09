@@ -1,21 +1,21 @@
-# QuikOrganaze — Звіти про дефекти
+# QuikOrganaze — Bug Reports
 
-## Підсумок
+## Summary
 
-Під час доступної браузерної перевірки підтверджених дефектів не виявлено.
+No confirmed defects were found during the available browser testing.
 
-Жодна перевірена поведінка не була позначена `Failed`. Результати зворотного зв’язку збиралися після реальних взаємодій із локальною сторінкою та перезавантажень.
+None of the tested behaviors were marked `Failed`. Feedback was collected after real interactions with the local page and page reloads.
 
 Regression checks for the separate overdue view and priority removal confirmed:
 
 - The overdue view contained only tasks with deadlines before the local current date.
 - Removing priority status left the task in the all-task and overdue views.
 
-## Зареєстровані дефекти
+## Registered Defects
 
-На цей момент зареєстрованих дефектів немає.
+There are no registered defects at this time.
 
-## Fix status
+## Fix Status
 
 No source fix was applied because no confirmed defect was present in the reviewed reports or executed affected tests.
 

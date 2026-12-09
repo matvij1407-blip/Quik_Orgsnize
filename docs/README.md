@@ -1,86 +1,86 @@
 # QuikOrganaze
 
-**QuikOrganaze** — це легкий та швидкий органайзер справ, побудований навколо підходу **«Стрічка розвантаження» (Instant Capture + Smart Triage)**. Продукт допомагає миттєво зафіксувати задачі без зайвого тертя та швидко навести лад, коли справ стає занадто багато.
+**QuikOrganaze** is a lightweight, fast task organizer built around the **"Release Stream" (Instant Capture + Smart Triage)** approach. The product helps users capture tasks immediately with minimal friction and quickly get organized when their to-do list becomes overwhelming.
 
 ---
 
-## 1. Яку проблему вирішує продукт
+## 1. The Problem the Product Solves
 
-Замість боротьби із симптомом «багато справ», **QuikOrganaze** усуває ключові причини перевантаження:
+Instead of merely addressing the symptom of "too many tasks," **QuikOrganaze** tackles the main causes of overload:
 
-* **Когнітивне перевантаження та страх забути важливе** — задачі більше не потрібно утримувати в пам'яті «на ходу».
-* **Фрагментація інформації** — замість розкиданих нотаток, повідомлень у месенджерах і стікерів усе потрапляє в єдину точку входу.
-* **Параліч пріоритезації** — довгий неструктурований список ділиться на прості робочі кошики, щоб було зрозуміло, що робити зараз, а що відкласти.
-* **Високий поріг входу у фіксацію задачі** — додавання справи займає лічені секунди без заповнення обов'язкових полів проєкту, тегів чи складних розкладів.
-
----
-
-## 2. Цільова аудиторія та типові ситуації
-
-### Основні користувачі
-* **Студенти та старшокласники** — поєднують навчання, дедлайни, підготовку до іспитів та особисті справи.
-* **Фрилансери та соло-підприємці** — самостійно ведуть кілька задач, клієнтських запитів і щоденних обов'язків.
-* **Спеціалісти інтелектуальної праці** — отримують багато вхідних мікрозадач під час роботи та комунікацій.
-* **Люди з високим побутовим навантаженням** — поєднують роботу, сімейні справи та поточні дрібниці.
-
-### Типові ситуації використання
-* **«На ходу» або в дорозі** — потрібно миттєво зафіксувати думку за кілька секунд, поки не відволікли.
-* **Під час дзвінка або зустрічі** — з'являються домовленості чи нові справи, які незручно заносити у складні системи.
-* **На старті дня** — короткий розбір накопиченого потоку, щоб сформувати реалістичний фокус на сьогодні.
-* **Наприкінці дня** — розвантаження невиконаних або змінених задач без відчуття хаосу та зайвого візуального шуму.
+* **Cognitive overload and fear of forgetting something important** — users no longer need to keep tasks in their memory while on the go.
+* **Fragmented information** — instead of scattered notes, messages, and sticky notes, everything goes to one place.
+* **Prioritization paralysis** — a long, unstructured list is divided into simple work buckets, making it clear what to do now and what can wait.
+* **High friction when capturing a task** — adding a task takes only a few seconds, without requiring project fields, tags, or complex schedules.
 
 ---
 
-## 3. Підхід до вирішення: «Стрічка розвантаження» (Instant Capture + Smart Triage)
+## 2. Target Audience and Typical Situations
 
-Логіка роботи будується на трьох кроках:
+### Primary users
+* **Students and high schoolers** — balance schoolwork, deadlines, exam preparation, and personal tasks.
+* **Freelancers and solo entrepreneurs** — independently manage multiple tasks, client requests, and daily responsibilities.
+* **Knowledge workers** — receive many small incoming tasks during work and communication.
+* **People with busy households** — balance work, family responsibilities, and everyday tasks.
 
-1. **Зафіксувати (Instant Capture)** — миттєвий запис задачі у загальний потік без зайвих налаштувань.
-2. **Розібрати (Smart Triage)** — швидкий розподіл кожної задачі у зрозумілий кошик призначення.
-3. **Виконати** — фокус на списку справ, відібраних на поточний день.
-
----
-
-## 4. Функціональність першої версії (MVP)
-
-### Етап 1. Обов'язкове ядро (без якого продукт не вирішує проблему)
-* **Миттєве додавання задачі (Instant Capture)** — одне поле швидкого вводу (`Enter` для миттєвого додавання) без обов'язкових додаткових полів.
-* **Стрічка розвантаження («Вхідні»)** — потік щойно доданих справ у компактному вигляді.
-* **Швидкий розбір («Тріаж» у 1 дію)** — перенесення задачі зі стрічки в один із кошиків:
-  * **Сьогодні** — справи для виконання найближчим часом;
-  * **На потім** — актуальні справи не на сьогодні;
-  * **Ідеї / Колись** — думки та пропозиції, які не повинні створювати тиск у поточному плані;
-  * **Виконано / Видалити** — швидке завершення або прибирання неактуального.
-* **Список «Сьогодні»** — окремий робочий список відібраних задач із можливістю відмічати виконання або повертати назад.
-* **Базове редагування та видалення** — зміна тексту задачі, перенесення між кошиками та видалення.
-
-### Етап 2. Покращення досвіду користувача
-* **Режим послідовного розбору (Triage mode)** — перегляд нерозібраних задач по одній для швидкого розвантаження великого списку.
-* **Швидкі дії (гарячі клавіші / свайпи)** — прискорення вводу та сортування.
-* **Просте нагадування / дата** — опціональна прив'язка до конкретного дня або часу без складних правил повторення.
-* **Скасування останньої дії (Undo)** — швидке повернення задачі у разі помилкового перенесення чи видалення.
-* **Лічильник нерозібраних справ** — ненав'язливий індикатор обсягу задач у «Вхідних».
-
-### Етап 3. Майбутні можливості (після перевірки MVP)
-* Гнучка структура під великі проєкти (теги, вкладені папки/проєкти, фільтри, залежності).
-* Підказки та напівавтоматичний розбір на основі звичок користувача.
-* Синхронізація між пристроями та імпорт із зовнішніх сервісів.
-* Короткі періодичні підсумки без перевантаження аналітикою.
+### Typical usage situations
+* **On the go or commuting** — capture a thought in a few seconds before getting distracted.
+* **During a call or meeting** — record agreements or new tasks that are inconvenient to enter into a complex system.
+* **At the start of the day** — quickly review accumulated tasks and set a realistic focus for today.
+* **At the end of the day** — clear out unfinished or changed tasks without creating a sense of chaos or visual clutter.
 
 ---
 
-## 5. Безпека, приватність та надійність даних
+## 3. Approach: "Release Stream" (Instant Capture + Smart Triage)
 
-* **Мінімізація персональних даних:** Продукт не вимагає зайвих даних про особу (ім'я, вік, стать, геолокація, контакти чи доступ до інших додатків).
-* **Обережність із вмістом задач:** Текст задач може містити чутливу або приватну інформацію, тому вміст задач не передається у сторонні трекери аналітики та не записується у логи помилок.
-* **Захист від помилок швидкого вводу та розбору:** Кожна задача має унікальний ідентифікатор і чіткі стани переходів, щоб швидкі кліки, свайпи, `Undo` або нестабільне з'єднання не призводили до втрати чи дублювання даних.
-* **Безпечний рендеринг тексту:** Користувацький текст задач обробляється як звичайний текст із валідацією довжини, щоб уникнути ін'єкцій та поломок інтерфейсу.
+The workflow has three steps:
+
+1. **Capture (Instant Capture)** — add a task to the general stream immediately, without extra setup.
+2. **Triage (Smart Triage)** — quickly move each task into a clear destination bucket.
+3. **Do** — focus on the tasks selected for the current day.
 
 ---
 
-## 6. Ключові сценарії для тестування перед запуском
+## 4. Version 1 Functionality (MVP)
 
-* Швидке додавання серії задач підряд (зокрема довгих рядків, пробілів і спецсимволів).
-* Серія швидких дій розбору (`Тріаж`) із використанням `Undo`.
-* Робота при повільному або перерваному з'єднанні та відновлення стану.
-* Перезавантаження/повторне відкриття застосунку зі збереженням кошиків і статусів задач.
+### Stage 1. Essential core (the product cannot solve the problem without it)
+* **Instant task entry (Instant Capture)** — one quick-entry field (`Enter` adds the task immediately), with no required additional fields.
+* **Task stream ("Inbox")** — a compact stream of newly added tasks.
+* **Quick triage (one action)** — move a task from the stream into one of the buckets:
+  * **Today** — tasks to complete soon;
+  * **Later** — relevant tasks that do not need to be done today;
+  * **Ideas / Someday** — thoughts and suggestions that should not add pressure to the current plan;
+  * **Completed / Delete** — quickly finish a task or remove an irrelevant one.
+* **"Today" list** — a separate working list of selected tasks, with the option to mark them complete or move them back.
+* **Basic editing and deletion** — change task text, move tasks between buckets, and delete them.
+
+### Stage 2. User experience improvements
+* **Sequential triage mode** — review unprocessed tasks one at a time to clear a large list quickly.
+* **Quick actions (keyboard shortcuts / swipes)** — speed up entry and sorting.
+* **Simple reminder / date** — optionally associate a specific day or time, without complex recurrence rules.
+* **Undo last action** — quickly restore a task after an accidental move or deletion.
+* **Unprocessed-task counter** — a subtle indicator of the number of tasks in the Inbox.
+
+### Stage 3. Future opportunities (after validating the MVP)
+* A flexible structure for larger projects (tags, nested folders/projects, filters, dependencies).
+* Suggestions and semi-automated triage based on user habits.
+* Synchronization across devices and imports from external services.
+* Brief periodic summaries without overwhelming users with analytics.
+
+---
+
+## 5. Security, Privacy, and Data Reliability
+
+* **Personal data minimization:** The product does not require unnecessary personal information (name, age, gender, location, contacts, or access to other apps).
+* **Care with task content:** Task text may contain sensitive or private information, so it is not sent to third-party analytics or written to error logs.
+* **Protection against quick-entry and triage errors:** Every task has a unique identifier and clear state transitions, so rapid clicks, swipes, Undo actions, or unstable connections do not cause data loss or duplication.
+* **Safe text rendering:** User-entered task text is handled as plain text and validated for length to prevent injection and interface breakage.
+
+---
+
+## 6. Key Pre-Launch Test Scenarios
+
+* Quickly add several tasks in a row, including long strings, whitespace, and special characters.
+* Perform a series of rapid triage actions and use Undo.
+* Use the app with a slow or interrupted connection and verify state recovery.
+* Reload or reopen the app and verify that task buckets and statuses are preserved.

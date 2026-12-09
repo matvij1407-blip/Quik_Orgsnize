@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5f7fb">
+    <meta name="theme-color" content="#000000">
     <title>QuikOrganaze — Органайзер справ</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
@@ -11,7 +11,15 @@
     <main class="app-shell">
       <header class="app-header">
         <div>
-          <p class="eyebrow">QuikOrganaze</p>
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" focusable="false">
+                <rect x="4" y="4" width="24" height="24" rx="7"></rect>
+                <path d="m10 16 4 4 8-9"></path>
+              </svg>
+            </span>
+            <p class="eyebrow">QuikOrganaze</p>
+          </div>
           <h1>Органайзер справ</h1>
         </div>
         <span id="taskCount" class="task-count" aria-live="polite"></span>
@@ -90,7 +98,7 @@
 
     <template id="taskTemplate">
       <li class="task-card">
-        <div class="task-card-main">
+        <div class="task-card-main task-card-view">
           <button class="priority-button" type="button" aria-pressed="false">
             <span class="priority-icon" aria-hidden="true"></span>
             <span class="priority-label"></span>
@@ -102,8 +110,28 @@
               <span class="urgency-label"></span>
             </p>
           </div>
+          <button class="edit-button" type="button">Редагувати</button>
           <button class="delete-button" type="button" aria-label="Видалити задачу">Видалити</button>
         </div>
+        <form class="task-edit-form" hidden>
+          <div class="edit-fields">
+            <div class="field">
+              <label>Назва задачі
+                <input class="edit-title" type="text" minlength="2" maxlength="120" required>
+              </label>
+            </div>
+            <div class="field">
+              <label>Дедлайн
+                <input class="edit-deadline" type="date" required>
+              </label>
+            </div>
+          </div>
+          <p class="edit-error field-error" role="alert"></p>
+          <div class="edit-actions">
+            <button class="button button-primary" type="submit">Зберегти</button>
+            <button class="button button-secondary" data-action="cancel-edit" type="button">Скасувати</button>
+          </div>
+        </form>
       </li>
     </template>
 

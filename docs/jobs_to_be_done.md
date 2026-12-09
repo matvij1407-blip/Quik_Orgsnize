@@ -1,24 +1,24 @@
 ### JTBD-001
-- Коли: Є дуже багато справ про які часто забуваю
-- Я хочу: Вчасно дізнаватися про задачі
-- Щоб: Побачити завдання і швидко його виконати
+- **When:** I have a lot of tasks that I often forget.
+- **I want to:** Be notified about tasks in time.
+- **So that:** I can see a task and complete it quickly.
 
 ### JTBD-002
-- Коли: Отримую декілька завдань в яких я гублюся
-- Я хочу: Нагадування про не виконану справу
-- Щоб: Побачити завдання і швидко його виконати
+- **When:** I receive several tasks and feel overwhelmed.
+- **I want to:** Get a reminder about an unfinished task.
+- **So that:** I can see a task and complete it quickly.
 
 ### JTBD-003
-- Коли: Потрібно вчасно дізнатися про завдання
-- Я хочу: Вчасно дізнаватися про задачі
-- Щоб: Побачити завдання і швидко його виконати
+- **When:** I need to learn about a task in time.
+- **I want to:** Be notified about tasks in time.
+- **So that:** I can see a task and complete it quickly.
 
 ### JTBD-004
-- Коли: Немає змоги пам'ятати про задачі
-- Я хочу: Отримувати Push-повідомлення з нагадуванням до задачі
-- Щоб: Побачити завдання і швидко його виконати
+- **When:** I cannot keep track of my tasks from memory.
+- **I want to:** Receive push notifications reminding me about a task.
+- **So that:** I can see a task and complete it quickly.
 
 ### JTBD-005
-- Коли: Користуюся незручним аналогом органайзера
-- Я хочу: Зрозумілий і зручний аналог 
-- Щоб: Побачити завдання і швидко його виконати
+- **When:** I use an inconvenient alternative to a task organizer.
+- **I want to:** Have a clear and convenient alternative.
+- **So that:** I can see a task and complete it quickly.
